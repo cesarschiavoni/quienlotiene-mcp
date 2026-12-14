@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.cesarschiavoni/quienlotiene-mostrador",
+  "description": "Public read-only MCP catalog connector for Mostrador (quienlotiene.app): discover participating local hardware & auto-parts merchants in Argentina, search visible products by name or SKU, inspect real prices/availability and store profiles (hours, pickup, shipping zones, contact).",
+  "version": "1.1.0",
+  "websiteUrl": "https://quienlotiene.app",
+  "repository": {
+    "url": "https://github.com/cesarschiavoni/quienlotiene-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://quienlotiene.app/api/public/mcp"
+    }
+  ]
+}
